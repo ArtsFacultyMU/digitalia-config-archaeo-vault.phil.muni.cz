@@ -190,12 +190,12 @@ module:
   text: 0
   token: 0
   toolbar: 0
-  tour: 0
   tracer: 0
   turnstile: 0
   turnstile_protect: 0
   twig_tweak: 0
   update: 0
+  upgrade_status: 0
   user: 0
   view_unpublished: 0
   views_bulk_edit: 0
