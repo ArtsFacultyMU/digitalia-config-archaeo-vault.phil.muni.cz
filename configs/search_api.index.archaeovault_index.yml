@@ -8,6 +8,7 @@ dependencies:
     - field.storage.digitalia_muni_entity.field_contact
     - field.storage.digitalia_muni_entity.field_first_names
     - field.storage.digitalia_muni_entity.field_last_names
+    - field.storage.digitalia_muni_entity.field_local_identifier
     - field.storage.digitalia_muni_entity.field_orcid
     - field.storage.digitalia_muni_entity.field_related_person
     - field.storage.digitalia_muni_entity.field_ror
@@ -31,6 +32,7 @@ dependencies:
     - field.storage.node.field_feature_specification
     - field.storage.node.field_feature_type
     - field.storage.node.field_frascati_subject_category
+    - field.storage.node.field_funding_reference
     - field.storage.node.field_language
     - field.storage.node.field_license
     - field.storage.node.field_member_of
@@ -330,6 +332,17 @@ field_settings:
         - field.storage.digitalia_muni_entity.field_first_names
         - field.storage.digitalia_muni_entity.field_related_person
         - field.storage.node.field_related_people
+      module:
+        - digitalia_muni_entity
+  field_funding_reference_field_local_identifier:
+    label: 'Funding » Digitalia muni custom entity » Local identifier'
+    datasource_id: 'entity:node'
+    property_path: 'field_funding_reference:entity:field_local_identifier'
+    type: string
+    dependencies:
+      config:
+        - field.storage.digitalia_muni_entity.field_local_identifier
+        - field.storage.node.field_funding_reference
       module:
         - digitalia_muni_entity
   field_language_name:
