@@ -93,7 +93,6 @@ third_party_settings:
         label_as_html: false
         description: ''
         required_fields: false
-        open: false
     group_time_reference:
       children:
         - field_temporal_subject

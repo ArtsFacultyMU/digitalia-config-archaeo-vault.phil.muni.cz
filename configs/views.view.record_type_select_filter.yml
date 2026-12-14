@@ -4,10 +4,6 @@ status: true
 dependencies:
   config:
     - taxonomy.vocabulary.islandora_models
-  content:
-    - 'taxonomy_term:assessment_type:0f1ce07d-e82a-4d3a-9f07-dc3152665a23'
-    - 'taxonomy_term:assessment_type:8bf9adc4-bfc9-4aac-9868-6dc5d00ec213'
-    - 'taxonomy_term:assessment_type:d7a5a237-a898-4563-b28f-f0f0f0b0c4ae'
   module:
     - rest
     - serialization
@@ -351,15 +347,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              content_editor: '0'
-              administrator: '0'
-              fedoraadmin: '0'
-              content_editor_junior: '0'
-              data_curator: '0'
-              contributor: '0'
-              workbench_user: '0'
-              workbench_minimum: '0'
             placeholder: ''
           is_grouped: false
           group_info:

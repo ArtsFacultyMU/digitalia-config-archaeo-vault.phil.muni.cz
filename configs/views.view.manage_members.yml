@@ -8,7 +8,6 @@ dependencies:
     - node
     - rest
     - serialization
-    - user
 _core:
   default_config_hash: Zwu8JUsBiYaxPko_9DbJJhA-ZZSGOm81I9XtT9NH3M4
 id: manage_members
@@ -317,7 +316,6 @@ display:
         - url
         - url.query_args
         - 'user.node_grants:view'
-        - user.permissions
       tags: {  }
   page_1:
     id: page_1
@@ -344,7 +342,6 @@ display:
         - url
         - url.query_args
         - 'user.node_grants:view'
-        - user.permissions
       tags: {  }
   rest_export_1:
     id: rest_export_1
@@ -373,5 +370,4 @@ display:
         - request_format
         - url
         - 'user.node_grants:view'
-        - user.permissions
       tags: {  }

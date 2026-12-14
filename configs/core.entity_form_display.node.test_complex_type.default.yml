@@ -18,7 +18,7 @@ dependencies:
     - content_moderation
     - inline_entity_form
     - path
-    - text
+    - text_with_summary
 id: node.test_complex_type.default
 targetEntityType: node
 bundle: test_complex_type

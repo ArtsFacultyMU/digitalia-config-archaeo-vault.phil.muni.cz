@@ -13,7 +13,7 @@ dependencies:
     - field.field.node.test_complex_type.field_test_subfield_2
     - node.type.test_complex_type
   module:
-    - text
+    - text_with_summary
     - user
 id: node.test_complex_type.teaser
 targetEntityType: node

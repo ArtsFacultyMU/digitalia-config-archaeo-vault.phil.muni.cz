@@ -6,8 +6,6 @@ dependencies:
     - field.storage.media.field_media_use
     - media.type.image
     - taxonomy.vocabulary.islandora_media_use
-  content:
-    - 'taxonomy_term:islandora_media_use:b41d5e18-7782-4caf-9fb1-28408cf121d3'
 _core:
   default_config_hash: bfstL81O8B-mDI8L3ueHM8dLjsJt7rTvPJRpEVXXSQ8
 id: media.image.field_media_use

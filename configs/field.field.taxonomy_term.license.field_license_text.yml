@@ -6,7 +6,7 @@ dependencies:
     - field.storage.taxonomy_term.field_license_text
     - taxonomy.vocabulary.license
   module:
-    - text
+    - text_with_summary
 id: taxonomy_term.license.field_license_text
 field_name: field_license_text
 entity_type: taxonomy_term

@@ -7,6 +7,7 @@ dependencies:
     - field.field.node.test_subfield_type.field_test_taxonomy
     - node.type.test_subfield_type
   module:
+    - content_moderation
     - path
 id: node.test_subfield_type.default
 targetEntityType: node
@@ -42,6 +43,12 @@ content:
     region: content
     settings:
       include_locked: true
+    third_party_settings: {  }
+  moderation_state:
+    type: moderation_state_default
+    weight: 100
+    region: content
+    settings: {  }
     third_party_settings: {  }
   path:
     type: path

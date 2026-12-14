@@ -6,8 +6,9 @@ dependencies:
     - field.field.node.page.body
     - node.type.page
   module:
+    - content_moderation
     - path
-    - text
+    - text_with_summary
 _core:
   default_config_hash: SfpLhPExzvR0MgFp0Wp7CrmgEnhcqQ-fXIWFhbf4ue0
 id: node.page.default

@@ -10,7 +10,7 @@ dependencies:
   module:
     - link
     - path
-    - text
+    - text_with_summary
 id: taxonomy_term.license.default
 targetEntityType: taxonomy_term
 bundle: license

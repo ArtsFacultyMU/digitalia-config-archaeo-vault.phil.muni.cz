@@ -6,8 +6,6 @@ dependencies:
     - field.storage.media.field_ingest_state
     - media.type.sip
     - taxonomy.vocabulary.ingest_state
-  content:
-    - 'taxonomy_term:ingest_state:b022f7b8-0222-436f-aca4-aa69ce756d4e'
 id: media.sip.field_ingest_state
 field_name: field_ingest_state
 entity_type: media

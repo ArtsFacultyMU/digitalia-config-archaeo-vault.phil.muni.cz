@@ -6,8 +6,6 @@ dependencies:
     - field.storage.node.field_frascati_subject_category
     - node.type.dataset
     - taxonomy.vocabulary.frascati_subject_category
-  content:
-    - 'taxonomy_term:frascati_subject_category:d852fbd3-a622-487e-ab78-04cceca500d0'
 id: node.dataset.field_frascati_subject_category
 field_name: field_frascati_subject_category
 entity_type: node

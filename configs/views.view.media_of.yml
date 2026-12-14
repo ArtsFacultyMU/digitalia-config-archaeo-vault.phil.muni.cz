@@ -10,9 +10,6 @@ dependencies:
     - field.storage.media.field_media_use
     - field.storage.media.field_mime_type
     - taxonomy.vocabulary.islandora_media_use
-  content:
-    - 'taxonomy_term:islandora_media_use:200c4607-b4b1-4d4f-8e10-5b0efeb93992'
-    - 'taxonomy_term:islandora_media_use:b41d5e18-7782-4caf-9fb1-28408cf121d3'
   module:
     - download_file
     - eva
@@ -538,6 +535,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
         options:

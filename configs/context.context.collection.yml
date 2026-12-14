@@ -23,7 +23,7 @@ conditions:
 reactions:
   blocks:
     id: blocks
+    saved: false
     blocks: {  }
     include_default_blocks: 1
-    saved: false
 weight: -9

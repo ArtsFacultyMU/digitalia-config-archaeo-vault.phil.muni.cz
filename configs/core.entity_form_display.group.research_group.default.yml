@@ -5,9 +5,7 @@ dependencies:
   config:
     - field.field.group.research_group.field_about
     - group.type.research_group
-    - workflows.workflow.research_group_workflow
   module:
-    - content_moderation
     - path
     - text
 id: group.research_group.default

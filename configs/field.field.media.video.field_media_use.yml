@@ -6,8 +6,6 @@ dependencies:
     - field.storage.media.field_media_use
     - media.type.video
     - taxonomy.vocabulary.islandora_media_use
-  content:
-    - 'taxonomy_term:islandora_media_use:b41d5e18-7782-4caf-9fb1-28408cf121d3'
 _core:
   default_config_hash: ItCCR1HuFMVGf78Nuj-Z05cB0GeyzPgPY9vORuQu8l4
 id: media.video.field_media_use
