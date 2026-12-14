@@ -207,7 +207,8 @@
                 "PHP 8.2 deprecation warning": "assets/patches/flysystem-stream-wrapper.patch"
             },
             "drupal/core": {
-                "Fix non-unique savepoint postgresql bug": "./patches/Connection-11.4.12.patch"
+                "Fix non-unique savepoint postgresql bug": "./patches/Connection-11.4.12.patch",
+                "Work around cache clearing problem": "./patches/3612050-paramconverter-invalid-argument-workaround.patch"
             },
             "drupal/persistent_identifiers-persistent_identifiers": {
 		"Reenable qualifier field in configuration": "./patches/hdl.module.patch",
