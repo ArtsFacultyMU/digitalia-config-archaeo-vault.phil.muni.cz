@@ -227,7 +227,8 @@
                 "Add dynamic csv file parameters 2": "./patches/DataTablesSettingsForm.patch"
             },
             "drupal/gin": {
-                "Fix missing help text icon": "./patches/gin_form-element.html.twig.patch"
+                "Fix missing help text icon": "./patches/gin_form-element.html.twig.patch",
+                "Fix description toggle": "./patches/gin_toggle-dependency-fix.patch"
             },
             "drupal/search_api_solr": {
                 "Fix statistics reporting (solr 10)": "./patches/core-admin-mbeans-endpoint-replaced.patch"
