@@ -194,7 +194,6 @@ module:
   turnstile_protect: 0
   twig_tweak: 0
   update: 0
-  upgrade_status: 0
   user: 0
   view_unpublished: 0
   views_bulk_edit: 0

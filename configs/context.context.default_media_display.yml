@@ -27,13 +27,17 @@ reactions:
     id: blocks
     uuid: 8c6ca09f-08f0-493c-8e1b-445011a8ccaa
     saved: false
+    include_default_blocks: 1
     blocks:
       661cf4da-b979-4478-8333-db01a1746d64:
-        uuid: 661cf4da-b979-4478-8333-db01a1746d64
         id: 'views_block:media_display_blocks-source'
         label: ''
-        provider: views
         label_display: '0'
+        provider: views
+        context_mapping: {  }
+        views_label: ''
+        items_per_page: 0
+        uuid: 661cf4da-b979-4478-8333-db01a1746d64
         region: content_above
         weight: '0'
         custom_id: views_block_media_display_blocks_source
@@ -41,9 +45,5 @@ reactions:
         css_class: ''
         unique: 0
         context_id: default_media_display
-        context_mapping: {  }
         third_party_settings: {  }
-        views_label: ''
-        items_per_page: none
-    include_default_blocks: 1
 weight: -4

@@ -27,13 +27,16 @@ reactions:
     id: blocks
     uuid: 50b9b25e-0836-4531-8a78-9698d71d81de
     saved: false
+    include_default_blocks: 1
     blocks:
       30e02221-7810-425f-abed-5b5f82da4612:
-        uuid: 30e02221-7810-425f-abed-5b5f82da4612
         id: openseadragon_block
         label: 'Multipage Viewer'
-        provider: openseadragon
         label_display: visible
+        provider: openseadragon
+        context_mapping: {  }
+        iiif_manifest_url: 'node/[node:nid]/book-manifest'
+        uuid: 30e02221-7810-425f-abed-5b5f82da4612
         region: content_above
         weight: '0'
         custom_id: openseadragon_block
@@ -41,8 +44,5 @@ reactions:
         css_class: ''
         unique: 0
         context_id: openseadragon_block
-        context_mapping: {  }
         third_party_settings: {  }
-        iiif_manifest_url: 'node/[node:nid]/book-manifest'
-    include_default_blocks: 1
 weight: -8

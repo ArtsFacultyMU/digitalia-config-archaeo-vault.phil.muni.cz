@@ -27,13 +27,15 @@ reactions:
     id: blocks
     uuid: 50b9b25e-0836-4531-8a78-9698d71d81de
     saved: false
+    include_default_blocks: 1
     blocks:
       f775e013-2400-48d4-a736-91890141dea3:
-        uuid: f775e013-2400-48d4-a736-91890141dea3
         id: mirador_block
         label: 'Mirador block'
-        provider: islandora_mirador
         label_display: '0'
+        provider: islandora_mirador
+        context_mapping: {  }
+        uuid: f775e013-2400-48d4-a736-91890141dea3
         region: content_above
         weight: '0'
         custom_id: mirador_block
@@ -41,8 +43,6 @@ reactions:
         css_class: ''
         unique: 0
         context_id: mirador_block_single_image_items
-        context_mapping: {  }
         third_party_settings: {  }
         iiif_manifest_url: '/node/[node:nid]/manifest'
-    include_default_blocks: 1
 weight: -8

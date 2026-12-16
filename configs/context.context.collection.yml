@@ -24,6 +24,6 @@ reactions:
   blocks:
     id: blocks
     saved: false
-    blocks: {  }
     include_default_blocks: 1
+    blocks: {  }
 weight: -9
