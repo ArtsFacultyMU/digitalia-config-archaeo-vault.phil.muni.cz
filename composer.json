@@ -208,6 +208,7 @@
             },
             "drupal/core": {
                 "Fix non-unique savepoint postgresql bug": "./patches/Connection-11.4.12.patch",
+                "Fix non-unique savepoint postgresql bug in other places": "./patches/2920527-mimic-implicit-commit-11.5.patch",
                 "Work around cache clearing problem": "./patches/3612050-paramconverter-invalid-argument-workaround.patch"
             },
             "drupal/persistent_identifiers-persistent_identifiers": {
