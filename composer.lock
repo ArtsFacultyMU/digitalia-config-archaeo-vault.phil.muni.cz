@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "57e8cccaddcb6d80648d2015fbda7045",
+    "content-hash": "480db97383bf7e3618b6145e56863275",
     "packages": [
         {
             "name": "adci/full-name-parser",
@@ -185,16 +185,16 @@
         },
         {
             "name": "behat/mink-browserkit-driver",
-            "version": "v2.3.0",
+            "version": "v2.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/minkphp/MinkBrowserKitDriver.git",
-                "reference": "d361516cba6e684bdc4518b9c044edc77f249e36"
+                "reference": "6cc18fcb71a2e14090182bd0eabddcd959eb56d9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/minkphp/MinkBrowserKitDriver/zipball/d361516cba6e684bdc4518b9c044edc77f249e36",
-                "reference": "d361516cba6e684bdc4518b9c044edc77f249e36",
+                "url": "https://api.github.com/repos/minkphp/MinkBrowserKitDriver/zipball/6cc18fcb71a2e14090182bd0eabddcd959eb56d9",
+                "reference": "6cc18fcb71a2e14090182bd0eabddcd959eb56d9",
                 "shasum": ""
             },
             "require": {
@@ -205,6 +205,7 @@
                 "symfony/dom-crawler": "^4.4 || ^5.0 || ^6.0 || ^7.0 || ^8.0"
             },
             "require-dev": {
+                "composer-runtime-api": "*",
                 "mink/driver-testsuite": "dev-master",
                 "phpstan/phpstan": "^1.10",
                 "phpstan/phpstan-phpunit": "^1.3",
@@ -247,10 +248,10 @@
             ],
             "support": {
                 "issues": "https://github.com/minkphp/MinkBrowserKitDriver/issues",
-                "source": "https://github.com/minkphp/MinkBrowserKitDriver/tree/v2.3.0"
+                "source": "https://github.com/minkphp/MinkBrowserKitDriver/tree/v2.3.1"
             },
-            "time": "2025-11-22T12:42:18+00:00",
-            "published-time": "2025-11-22T12:43:02+00:00"
+            "time": "2026-12-17T11:16:19+00:00",
+            "published-time": "2026-12-17T11:17:09+00:00"
         },
         {
             "name": "brick/math",
@@ -3847,16 +3848,16 @@
         },
         {
             "name": "drupal/core",
-            "version": "11.5.0",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core.git",
-                "reference": "54b61a745705072e3516b66409664591203774b7"
+                "reference": "a4734b8206cc16c1ca8ff368f5e2608f0370c293"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core/zipball/54b61a745705072e3516b66409664591203774b7",
-                "reference": "54b61a745705072e3516b66409664591203774b7",
+                "url": "https://api.github.com/repos/drupal/core/zipball/a4734b8206cc16c1ca8ff368f5e2608f0370c293",
+                "reference": "a4734b8206cc16c1ca8ff368f5e2608f0370c293",
                 "shasum": ""
             },
             "require": {
@@ -3896,19 +3897,19 @@
                 "symfony/event-dispatcher": "^7.4",
                 "symfony/filesystem": "^7.4",
                 "symfony/finder": "^7.4",
-                "symfony/http-foundation": "^7.4.13",
-                "symfony/http-kernel": "^7.4.12",
-                "symfony/mailer": "^7.4.12",
-                "symfony/mime": "^7.4.12",
+                "symfony/http-foundation": "^7.4.27",
+                "symfony/http-kernel": "^7.4.27",
+                "symfony/mailer": "^7.4.27",
+                "symfony/mime": "^7.4.27",
                 "symfony/polyfill-iconv": "^1.32",
                 "symfony/polyfill-php84": "^1.32",
                 "symfony/polyfill-php85": "^1.32",
                 "symfony/polyfill-php86": "^1.37",
                 "symfony/process": "^7.4.5",
-                "symfony/psr-http-message-bridge": "^7.4",
-                "symfony/routing": "^7.4.13",
+                "symfony/psr-http-message-bridge": "^7.4.27",
+                "symfony/routing": "^7.4.27",
                 "symfony/runtime": "^7.4.12",
-                "symfony/serializer": "^7.4",
+                "symfony/serializer": "^7.4.27",
                 "symfony/validator": "^7.4",
                 "symfony/yaml": "^7.4.12",
                 "twig/html-extra": "^3.23",
@@ -4029,7 +4030,7 @@
             ],
             "description": "Drupal is an open source content management platform powering millions of websites and applications.",
             "support": {
-                "source": "https://github.com/drupal/core/tree/11.5.0"
+                "source": "https://github.com/drupal/core/tree/11.5.1"
             },
             "funding": [
                 {
@@ -4037,12 +4038,12 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-10T22:55:25+00:00",
-            "published-time": "2026-12-11T00:06:01+00:00"
+            "time": "2026-12-16T17:12:38+00:00",
+            "published-time": "2026-12-16T18:02:01+00:00"
         },
         {
             "name": "drupal/core-composer-scaffold",
-            "version": "11.5.0",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-composer-scaffold.git",
@@ -4086,23 +4087,23 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.5.0"
+                "source": "https://github.com/drupal/core-composer-scaffold/tree/11.5.1"
             },
             "time": "2026-07-09T23:23:20+00:00",
-            "published-time": "2026-12-11T00:07:13+00:00"
+            "published-time": "2026-12-16T18:03:13+00:00"
         },
         {
             "name": "drupal/core-dev",
-            "version": "11.5.0",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-dev.git",
-                "reference": "11bf2e7c1d65c0458acc3f16c3b6730e7438f9b3"
+                "reference": "6e4bed14a01ba58a256edfdad5a997ed0f91962e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-dev/zipball/11bf2e7c1d65c0458acc3f16c3b6730e7438f9b3",
-                "reference": "11bf2e7c1d65c0458acc3f16c3b6730e7438f9b3",
+                "url": "https://api.github.com/repos/drupal/core-dev/zipball/6e4bed14a01ba58a256edfdad5a997ed0f91962e",
+                "reference": "6e4bed14a01ba58a256edfdad5a997ed0f91962e",
                 "shasum": ""
             },
             "require": {
@@ -4124,10 +4125,10 @@
                 "phpstan/phpstan": "^1.12.27 || ^2.3.6",
                 "phpstan/phpstan-phpunit": "^1.4.2 || ^2.1.1",
                 "phpunit/phpunit": "^11.5.50",
-                "symfony/browser-kit": "^7.4",
+                "symfony/browser-kit": "^7.4.27",
                 "symfony/css-selector": "^7.4",
-                "symfony/dom-crawler": "^7.4.12",
-                "symfony/error-handler": "^7.4",
+                "symfony/dom-crawler": "^7.4.27",
+                "symfony/error-handler": "^7.4.27",
                 "symfony/lock": "^7.4",
                 "symfony/var-dumper": "^7.4",
                 "vincentlanglet/twig-cs-fixer": "^4.0"
@@ -4147,14 +4148,14 @@
             ],
             "description": "require-dev dependencies from drupal/drupal; use in addition to drupal/core-recommended to run tests from drupal/core.",
             "support": {
-                "source": "https://github.com/drupal/core-dev/tree/11.5.0"
+                "source": "https://github.com/drupal/core-dev/tree/11.5.1"
             },
-            "time": "2026-11-19T14:17:30+00:00",
-            "published-time": "2026-12-11T00:07:19+00:00"
+            "time": "2026-12-16T12:24:59+00:00",
+            "published-time": "2026-12-16T18:03:19+00:00"
         },
         {
             "name": "drupal/core-project-message",
-            "version": "11.5.0",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-project-message.git",
@@ -4192,30 +4193,30 @@
                 "drupal"
             ],
             "support": {
-                "source": "https://github.com/drupal/core-project-message/tree/11.5.0"
+                "source": "https://github.com/drupal/core-project-message/tree/11.5.1"
             },
             "time": "2026-01-07T19:00:53+00:00",
-            "published-time": "2026-12-11T00:06:37+00:00"
+            "published-time": "2026-12-16T18:02:37+00:00"
         },
         {
             "name": "drupal/core-recommended",
-            "version": "11.5.0",
+            "version": "11.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/drupal/core-recommended.git",
-                "reference": "04408f2ae89252ad1af535d49295d492e3057646"
+                "reference": "263e3f0203135cdd547a8e44263665ac6fdc5f59"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/04408f2ae89252ad1af535d49295d492e3057646",
-                "reference": "04408f2ae89252ad1af535d49295d492e3057646",
+                "url": "https://api.github.com/repos/drupal/core-recommended/zipball/263e3f0203135cdd547a8e44263665ac6fdc5f59",
+                "reference": "263e3f0203135cdd547a8e44263665ac6fdc5f59",
                 "shasum": ""
             },
             "require": {
                 "asm89/stack-cors": "~v2.4.0",
                 "composer/semver": "~3.6.0",
                 "doctrine/lexer": "~3.0.3",
-                "drupal/core": "11.5.0",
+                "drupal/core": "11.5.1",
                 "egulias/email-validator": "~4.0.4",
                 "justinrainbow/json-schema": "~6.14.0",
                 "marc-mabe/php-enum": "~v4.7.2",
@@ -4233,30 +4234,30 @@
                 "psr/log": "~3.0.2",
                 "ralouphie/getallheaders": "~3.0.3",
                 "revolt/event-loop": "~v1.0.9",
-                "symfony/console": "~v7.4.24",
-                "symfony/dependency-injection": "~v7.4.24",
+                "symfony/console": "~v7.4.27",
+                "symfony/dependency-injection": "~v7.4.27",
                 "symfony/deprecation-contracts": "~v3.8.1",
-                "symfony/error-handler": "~v7.4.22",
+                "symfony/error-handler": "~v7.4.27",
                 "symfony/event-dispatcher": "~v7.4.17",
                 "symfony/event-dispatcher-contracts": "~v3.8.1",
-                "symfony/filesystem": "~v7.4.24",
-                "symfony/finder": "~v7.4.24",
-                "symfony/http-foundation": "~v7.4.24",
-                "symfony/http-kernel": "~v7.4.24",
-                "symfony/mailer": "~v7.4.24",
-                "symfony/mime": "~v7.4.24",
-                "symfony/process": "~v7.4.24",
-                "symfony/psr-http-message-bridge": "~v7.4.24",
-                "symfony/routing": "~v7.4.24",
-                "symfony/runtime": "~v7.4.24",
-                "symfony/serializer": "~v7.4.24",
+                "symfony/filesystem": "~v7.4.27",
+                "symfony/finder": "~v7.4.27",
+                "symfony/http-foundation": "~v7.4.27",
+                "symfony/http-kernel": "~v7.4.27",
+                "symfony/mailer": "~v7.4.27",
+                "symfony/mime": "~v7.4.27",
+                "symfony/process": "~v7.4.27",
+                "symfony/psr-http-message-bridge": "~v7.4.27",
+                "symfony/routing": "~v7.4.27",
+                "symfony/runtime": "~v7.4.26",
+                "symfony/serializer": "~v7.4.27",
                 "symfony/service-contracts": "~v3.8.1",
-                "symfony/string": "~v7.4.24",
+                "symfony/string": "~v7.4.27",
                 "symfony/translation-contracts": "~v3.8.1",
-                "symfony/validator": "~v7.4.24",
-                "symfony/var-dumper": "~v7.4.24",
-                "symfony/var-exporter": "~v7.4.22",
-                "symfony/yaml": "~v7.4.24"
+                "symfony/validator": "~v7.4.27",
+                "symfony/var-dumper": "~v7.4.26",
+                "symfony/var-exporter": "~v7.4.27",
+                "symfony/yaml": "~v7.4.27"
             },
             "conflict": {
                 "webflo/drupal-core-strict": "*"
@@ -4273,10 +4274,10 @@
             ],
             "description": "Core and its dependencies with known-compatible minor versions. Require this project INSTEAD OF drupal/core.",
             "support": {
-                "source": "https://github.com/drupal/core-recommended/tree/11.5.0"
+                "source": "https://github.com/drupal/core-recommended/tree/11.5.1"
             },
-            "time": "2026-12-10T22:55:25+00:00",
-            "published-time": "2026-12-11T00:06:52+00:00"
+            "time": "2026-12-16T17:12:38+00:00",
+            "published-time": "2026-12-16T18:02:53+00:00"
         },
         {
             "name": "drupal/csv_serialization",
@@ -5549,6 +5550,10 @@
             ],
             "description": "Allows to replace files",
             "homepage": "https://www.drupal.org/project/file_replace",
+            "keywords": [
+                "Media",
+                "Minimally maintained"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/file_replace"
             },
@@ -5686,17 +5691,17 @@
         },
         {
             "name": "drupal/flysystem",
-            "version": "2.3.1",
+            "version": "2.3.3",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/flysystem.git",
-                "reference": "2.3.1"
+                "reference": "2.3.3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/flysystem-2.3.1.zip",
-                "reference": "2.3.1",
-                "shasum": "aaf757d52417c88e10cbac61d2bbce9109fde0d5"
+                "url": "https://ftp.drupal.org/files/projects/flysystem-2.3.3.zip",
+                "reference": "2.3.3",
+                "shasum": "2b86d9db7d81bdbe553024a31453c19b6c9bed7a"
             },
             "require": {
                 "codementality/flysystem-stream-wrapper": "^1.1.2",
@@ -5711,8 +5716,8 @@
             "type": "drupal-module",
             "extra": {
                 "drupal": {
-                    "version": "2.3.1",
-                    "datestamp": "1783094062",
+                    "version": "2.3.3",
+                    "datestamp": "1797517221",
                     "security-coverage": {
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
@@ -5771,7 +5776,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/flysystem"
             },
-            "published-time": "2026-07-03T15:54:01+00:00"
+            "published-time": "2026-12-17T14:20:00+00:00"
         },
         {
             "name": "drupal/fpa",
@@ -11025,16 +11030,16 @@
         },
         {
             "name": "google/recaptcha",
-            "version": "2.2.0",
+            "version": "2.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/google/recaptcha.git",
-                "reference": "5dd511e6f1f586984066f932c7293ccd571d42cc"
+                "reference": "65288f22274185436608ddea9d7aa8282e6eff45"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/google/recaptcha/zipball/5dd511e6f1f586984066f932c7293ccd571d42cc",
-                "reference": "5dd511e6f1f586984066f932c7293ccd571d42cc",
+                "url": "https://api.github.com/repos/google/recaptcha/zipball/65288f22274185436608ddea9d7aa8282e6eff45",
+                "reference": "65288f22274185436608ddea9d7aa8282e6eff45",
                 "shasum": ""
             },
             "require": {
@@ -11054,7 +11059,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.2.x-dev"
+                    "dev-main": "2.3.x-dev"
                 }
             },
             "autoload": {
@@ -11079,8 +11084,8 @@
                 "issues": "https://github.com/google/recaptcha/issues",
                 "source": "https://github.com/google/recaptcha"
             },
-            "time": "2026-11-19T11:21:43+00:00",
-            "published-time": "2026-11-19T11:22:55+00:00"
+            "time": "2026-12-16T13:42:04+00:00",
+            "published-time": "2026-12-16T13:46:05+00:00"
         },
         {
             "name": "grasmash/expander",
@@ -11194,16 +11199,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.0",
+            "version": "7.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324"
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
-                "reference": "03a172fa651c5c99bddd36c9c75e9fc0bcd75324",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
+                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
                 "shasum": ""
             },
             "require": {
@@ -11302,7 +11307,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.0"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
             },
             "funding": [
                 {
@@ -11318,8 +11323,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:25:19+00:00",
-            "published-time": "2026-12-15T23:25:55+00:00"
+            "time": "2026-12-17T00:46:39+00:00",
+            "published-time": "2026-12-17T00:47:48+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -11765,16 +11770,16 @@
         },
         {
             "name": "itamair/geophp",
-            "version": "1.12",
+            "version": "1.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/itamair/geoPHP.git",
-                "reference": "e0f87ad0e45f3898892a8f3bc02e8717c01554fb"
+                "reference": "67c588b792ade824ef594425afc94a869b77d1ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/itamair/geoPHP/zipball/e0f87ad0e45f3898892a8f3bc02e8717c01554fb",
-                "reference": "e0f87ad0e45f3898892a8f3bc02e8717c01554fb",
+                "url": "https://api.github.com/repos/itamair/geoPHP/zipball/67c588b792ade824ef594425afc94a869b77d1ff",
+                "reference": "67c588b792ade824ef594425afc94a869b77d1ff",
                 "shasum": ""
             },
             "require-dev": {
@@ -11783,7 +11788,8 @@
             "type": "library",
             "autoload": {
                 "classmap": [
-                    "geoPHP.inc"
+                    "geoPHP.inc",
+                    "lib/"
                 ]
             },
             "notification-url": "https://packagist.org/downloads/",
@@ -11806,10 +11812,10 @@
             "homepage": "https://github.com/itamair/geoPHP",
             "support": {
                 "issues": "https://github.com/itamair/geoPHP/issues",
-                "source": "https://github.com/itamair/geoPHP/tree/1.12"
+                "source": "https://github.com/itamair/geoPHP/tree/1.13"
             },
-            "time": "2026-04-02T10:02:52+00:00",
-            "published-time": "2026-04-02T10:03:23+00:00"
+            "time": "2026-12-17T12:28:24+00:00",
+            "published-time": "2026-12-17T12:29:46+00:00"
         },
         {
             "name": "justinrainbow/json-schema",
@@ -13103,16 +13109,16 @@
         },
         {
             "name": "mikey179/vfsstream",
-            "version": "v1.6.12",
+            "version": "v1.6.13",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bovigo/vfsStream.git",
-                "reference": "fe695ec993e0a55c3abdda10a9364eb31c6f1bf0"
+                "reference": "516eb092b620059d42965d114507ae069ab968d3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bovigo/vfsStream/zipball/fe695ec993e0a55c3abdda10a9364eb31c6f1bf0",
-                "reference": "fe695ec993e0a55c3abdda10a9364eb31c6f1bf0",
+                "url": "https://api.github.com/repos/bovigo/vfsStream/zipball/516eb092b620059d42965d114507ae069ab968d3",
+                "reference": "516eb092b620059d42965d114507ae069ab968d3",
                 "shasum": ""
             },
             "require": {
@@ -13151,8 +13157,8 @@
                 "source": "https://github.com/bovigo/vfsStream/tree/master",
                 "wiki": "https://github.com/bovigo/vfsStream/wiki"
             },
-            "time": "2024-08-29T18:43:31+00:00",
-            "published-time": "2024-08-29T18:46:25+00:00"
+            "time": "2026-12-17T08:23:42+00:00",
+            "published-time": "2026-12-17T08:25:12+00:00"
         },
         {
             "name": "mjordan/islandora_workbench_integration",
